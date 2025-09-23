@@ -4,11 +4,11 @@ import folhitaLogo from "@/assets/folhita-logo.png";
 
 const Hero = () => {
   const handleWhatsApp = () => {
-    window.open("https://wa.me/5573981582910", "_blank");
+    window.open("https://wa.me/5573999896077", "_blank");
   };
 
   const handleCall = () => {
-    window.open("tel:+5573981582910", "_blank");
+    window.open("tel:+5573999896077", "_blank");
   };
 
   return (
@@ -71,7 +71,7 @@ const Hero = () => {
               className="w-full sm:w-auto text-base md:text-lg px-8 py-4"
             >
               <Phone className="w-5 h-5" />
-              (73) 98158-2910
+              (73) 99989-6077
             </Button>
           </div>
 

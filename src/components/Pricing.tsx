@@ -7,7 +7,7 @@ import { ptBR } from "date-fns/locale";
 
 const Pricing = () => {
   const handleWhatsApp = () => {
-    window.open("https://wa.me/5573981582910", "_blank");
+    window.open("https://wa.me/5573999896077", "_blank");
   };
 
   // Calcula o último dia do mês atual
