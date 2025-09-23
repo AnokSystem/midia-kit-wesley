@@ -5,7 +5,7 @@ import folhitaLogo from "@/assets/folhita-logo.png";
 
 const Contact = () => {
   const handleWhatsApp = () => {
-    window.open("https://wa.me/5573999896077", "_blank");
+    window.open("https://wa.me/5573999896077?text=Ol%C3%A1%2C%20Gostaria%20de%20fazer%20um%20or%C3%A7amento", "_blank");
   };
 
   const handleCall = () => {

@@ -93,7 +93,7 @@ export default function Gallery() {
             Quer ver seu projeto aqui também?
           </p>
           <a 
-            href="https://wa.me/5573981582910?text=Olá! Gostaria de fazer um orçamento para um projeto de comunicação visual."
+            href="https://wa.me/5573999896077?text=Ol%C3%A1%2C%20Gostaria%20de%20fazer%20um%20or%C3%A7amento"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-gradient-to-r from-brand-green to-green-600 text-white px-8 py-4 rounded-full font-semibold hover:shadow-lg hover:shadow-brand-green/25 transition-all duration-300 hover:scale-105"
