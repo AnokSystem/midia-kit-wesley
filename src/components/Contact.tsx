@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { MessageCircle, Phone, Mail, Instagram, Facebook, Linkedin } from "lucide-react";
-import folhitaLogo from "@/assets/folhita-logo.png";
+import folhitaLogo from "@/assets/folhita-logo-new.png";
 
 const Contact = () => {
   const handleWhatsApp = () => {

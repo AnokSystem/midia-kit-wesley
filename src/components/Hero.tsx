@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Phone, MessageCircle } from "lucide-react";
-import folhitaLogo from "@/assets/folhita-logo.png";
+import folhitaLogo from "@/assets/folhita-logo-new.png";
 
 const Hero = () => {
   const handleWhatsApp = () => {
